@@ -1,0 +1,25 @@
+==================================================
+          REPORTE DE EJECUCIÓN DE TESTS           
+==================================================
+Total de Tests Ejecutados : 24
+Tests Aprobados           : 14
+Tests Fallidos            : 10
+Tiempo Total Acumulado    : 1332,00 segundos
+Tiempo Promedio por Test  : 55,50 segundos
+==================================================
+
+>>> DETALLE DE TESTS FALLIDOS:
+--------------------------------------------------
+ID         | Nombre del Test           | Tiempo    
+--------------------------------------------------
+11         | Test11                    | 41,00s
+22         | Test22                    | 36,00s
+13         | Test13                    | 38,00s
+14         | Test14                    | 64,00s
+17         | Test17                    | 58,00s
+2          | Test2                     | 48,00s
+5          | Test5                     | 91,00s
+8          | Test8                     | 53,00s
+20         | Test20                    | 49,00s
+21         | Test21                    | 62,00s
+--------------------------------------------------
