@@ -8,6 +8,7 @@ public class App
 {
     public static void main( String[] args )
     {
-        System.out.println( "Hello World!" );
+        ArchivoCSV reportDataTest = new ArchivoCSV();
+        reportDataTest.crearReporte(reportDataTest.leerArchivo("dataTest.csv"));
     }
 }

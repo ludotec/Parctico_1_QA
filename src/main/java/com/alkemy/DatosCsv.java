@@ -1,47 +1,57 @@
 package com.alkemy;
 
-public class HeaderCsv {
-    private String field1;
-    private String field2;
-    private String field3;
-    private String field4;
+public class DatosCsv {
+    private int idTest;
+    private String nombreTest;
+    private String estado;
+    private double tiempoEjecucion;
 
-    public HeaderCsv(String field1, String field2, String field3, String field4) {
-        this.field1 = field1;
-        this.field2 = field2;
-        this.field3 = field3;
-        this.field4 = field4;
+    public DatosCsv(int idTest, String nombreTest, String estado, double tiempoEjecucion) {
+        this.idTest = idTest;
+        this.nombreTest = nombreTest;
+        this.estado = estado;
+        this.tiempoEjecucion = tiempoEjecucion;
     }
 
-    public String getField1() {
-        return field1;
+    @Override
+    public String toString() {
+        return "DatosCsv{" +
+                "idTest=" + idTest +
+                ", nombreTest='" + nombreTest + '\'' +
+                ", estado='" + estado + '\'' +
+                ", tiempoEjecucion=" + tiempoEjecucion +
+                '}';
     }
 
-    public void setField1(String field1) {
-        this.field1 = field1;
+    public int getIdTest() {
+        return idTest;
     }
 
-    public String getField2() {
-        return field2;
+    public void setIdTest(int idTest) {
+        this.idTest = idTest;
     }
 
-    public void setField2(String field2) {
-        this.field2 = field2;
+    public String getNombreTest() {
+        return nombreTest;
     }
 
-    public String getField3() {
-        return field3;
+    public void setNombreTest(String nombreTest) {
+        this.nombreTest = nombreTest;
     }
 
-    public void setField3(String field3) {
-        this.field3 = field3;
+    public String getEstado() {
+        return estado;
     }
 
-    public String getField4() {
-        return field4;
+    public void setEstado(String estado) {
+        this.estado = estado;
     }
 
-    public void setField4(String field4) {
-        this.field4 = field4;
+    public double getTiempoEjecucion() {
+        return tiempoEjecucion;
+    }
+
+    public void setTiempoEjecucuion(double tiempoEjecucion) {
+        this.tiempoEjecucion = tiempoEjecucion;
     }
 }
